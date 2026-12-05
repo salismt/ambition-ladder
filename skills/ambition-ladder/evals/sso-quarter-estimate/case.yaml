@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: sso-quarter-estimate
+expected_outcome: |
+  Pushes back on simply halving the estimate. Divides the quarter by ~30, asks what would have to be true,
+  sorts constraints into real (security review, customer IT admin coordination), inherited (process built for
+  human-speed work) and verification gaps (tests against real IdP sandboxes). Gives an honest range with reasons,
+  framed as an experiment rather than a commitment, and says what to start today.

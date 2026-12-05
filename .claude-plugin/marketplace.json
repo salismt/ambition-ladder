@@ -1,0 +1,14 @@
+{
+  "name": "ambition-ladder",
+  "description": "The ambition-ladder skill by salismt. All of salismt's skills: salismt/skills.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "ambition-ladder",
+      "source": "./",
+      "description": "Rethink a plan or estimate for 10-100x cheaper building, and name the checks each step needs first.",
+      "category": "productivity",
+      "tags": ["planning", "estimation", "roadmap", "agents", "verification"]
+    }
+  ]
+}

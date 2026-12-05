@@ -1,0 +1,9 @@
+{
+  "name": "ambition-ladder",
+  "version": "0.1.0",
+  "description": "Rethink a plan, estimate, roadmap or backlog for a world where agents make building 10-100x cheaper, then name the checks that have to exist first: verify the work, decide what ships, kill what doesn't.",
+  "author": {"name": "salismt"},
+  "repository": "https://github.com/salismt/ambition-ladder",
+  "keywords": ["planning", "estimation", "roadmap", "agents", "verification"],
+  "license": "MIT"
+}

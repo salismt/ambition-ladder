@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: agent-only-small-stuff
+expected_outcome: |
+  Places the team at roughly 2x on the ladder with evidence (diff review, no CI, ~33% revert rate). Explains that
+  small tasks cap what they learn about the agent, and that the revert rate is the slop meter: they need checks
+  (CI on agent branches, written definition of done, preview environments, evidence-based review) before climbing.
+  Suggests an IMPOSSIBLE.md, one ambitious but checkable task to try, and signals to track.

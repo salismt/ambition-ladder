@@ -1,0 +1,11 @@
+{
+  "name": "ambition-ladder",
+  "displayName": "Ambition Ladder",
+  "version": "0.1.0",
+  "description": "Rethink a plan, estimate, roadmap or backlog for a world where agents make building 10-100x cheaper, then name the checks that have to exist first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay \"Your Ambition is your Agent's Bottleneck\".",
+  "author": {"name": "salismt", "url": "https://github.com/salismt"},
+  "homepage": "https://github.com/salismt/ambition-ladder",
+  "repository": "https://github.com/salismt/ambition-ladder",
+  "license": "MIT",
+  "keywords": ["planning", "estimation", "roadmap", "agents", "verification", "product"]
+}
